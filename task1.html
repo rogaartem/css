@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Клуб Маленьких Лапок</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Nunito', sans-serif; }
+    </style>
+</head>
+<body class="bg-orange-50 text-gray-800">
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl">🐾</span>
+                <h1 class="text-xl font-bold text-orange-600">DogLovers</h1>
+            </div>
+            <nav>
+                <ul class="flex space-x-6 text-sm font-semibold">
+                    <li><a href="#mops" class="hover:text-orange-500 transition">Мопс</a></li>
+                    <li><a href="#dachshund" class="hover:text-orange-500 transition">Такса</a></li>
+                    <li><a href="#corgi" class="hover:text-orange-500 transition">Коргі</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="bg-orange-100 py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6 text-gray-900">
+                Найкращі друзі людини
+            </h2>
+            <p class="text-lg text-gray-700 mb-8 max-w-2xl mx-auto">
+                Вони різні за характером та формою, але однаково чудово підіймають настрій.
+                Дізнайтеся більше про нашу "велику трійку" маленьких собак.
+            </p>
+            <a href="#gallery" class="bg-orange-500 text-white px-8 py-3 rounded-full font-bold hover:bg-orange-600 transition duration-300 shadow-lg transform hover:-translate-y-1">
+                Дивитися фото
+            </a>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-16 container mx-auto px-4">
+        <h3 class="text-3xl font-bold text-center mb-12">Оберіть свого улюбленця</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div id="mops" class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition duration-300 flex flex-col">
+                <div class="h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?w=800&q=80" alt="Мопс" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h4 class="text-2xl font-bold mb-2 text-gray-800">Мопс</h4>
+                    <span class="bg-yellow-100 text-yellow-800 text-xs font-semibold px-2.5 py-0.5 rounded">Комедійний</span>
+                    <p class="text-gray-600 mt-4">
+                        Маленький, кремезний і сповнений любові. Їхнє фірмове рохкання та зморшкувата мордочка не залишать нікого байдужим.
+                    </p>
+                </div>
+                <div class="p-6 pt-0">
+                    <button class="w-full border-2 border-orange-500 text-orange-500 font-bold py-2 rounded-lg hover:bg-orange-500 hover:text-white transition">Детальніше</button>
+                </div>
+            </div>
+
+            <div id="dachshund" class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition duration-300 flex flex-col">
+                <div class="h-64 overflow-hidden">
+                    <img src="https://img1.akspic.ru/crops/9/7/3/3379/3379-poroda-avstrijskaya_gladkosherstnaya_gonch-sobaka_porody-porody_sobak-morda-1920x1080.jpg" alt="Такса" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h4 class="text-2xl font-bold mb-2 text-gray-800">Такса</h4>
+                    <span class="bg-red-100 text-red-800 text-xs font-semibold px-2.5 py-0.5 rounded">Мисливець</span>
+                    <p class="text-gray-600 mt-4">
+                        Довга спинка та короткі лапки приховують хоробре серце. Такси енергійні, розумні та дуже віддані своїм господарям.
+                    </p>
+                </div>
+                <div class="p-6 pt-0">
+                    <button class="w-full border-2 border-orange-500 text-orange-500 font-bold py-2 rounded-lg hover:bg-orange-500 hover:text-white transition">Детальніше</button>
+                </div>
+            </div>
+
+            <div id="corgi" class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition duration-300 flex flex-col">
+                <div class="h-64 overflow-hidden">
+                    <img src="https://images.wallpaperscraft.ru/image/single/velshkorgi_sobaka_korichnevyj_156371_1920x1080.jpg" alt="Коргі" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                </div>
+                <div class="p-6 flex-grow">
+                    <h4 class="text-2xl font-bold mb-2 text-gray-800">Коргі</h4>
+                    <span class="bg-orange-100 text-orange-800 text-xs font-semibold px-2.5 py-0.5 rounded">Королівський</span>
+                    <p class="text-gray-600 mt-4">
+                        Улюбленці королеви. Пухнасті сіднички та великі вуха роблять їх зірками інтернету. Дуже розумні вівчарки в малому тілі.
+                    </p>
+                </div>
+                <div class="p-6 pt-0">
+                    <button class="w-full border-2 border-orange-500 text-orange-500 font-bold py-2 rounded-lg hover:bg-orange-500 hover:text-white transition">Детальніше</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2025 Всі права захищені. Сайт про найкращих песиків.</p>
+            <p class="text-gray-500 text-sm mt-2">Виконано з використанням Tailwind CSS</p>
+        </div>
+    </footer>
+
+</body>
+</html>
